@@ -24,6 +24,8 @@ public class Main {
         System.out.println(productMap.get(6));
         System.out.println(productMap.get(1006));
         System.out.println(productMap.get(5));
+        System.out.println(productMap.containsKey(1006));
+        System.out.println(productMap.containsKey(7));
 
         System.out.println("");
         System.out.println("Productos antes de eliminacion: ");
